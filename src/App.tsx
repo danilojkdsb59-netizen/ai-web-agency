@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import { Activity, ArrowUpRight, Bot, BriefcaseBusiness, CheckCircle2, CircleDot, Globe2, LayoutDashboard, Search, Settings2, ShieldCheck, Sparkles, Users } from "lucide-react";
 
 type Lead = { company: string; niche: string; market: string; status: string; score: number };
@@ -58,6 +58,6 @@ export default function App() {
   </div>;
 }
 
-function Stat({icon,label,value,note}: {icon: React.ReactNode;label:string;value:string;note:string}) {
+function Stat({icon,label,value,note}: {icon: ReactNode;label:string;value:string;note:string}) {
   return <div className="stat-card"><div className="stat-top">{icon}<span>{label}</span></div><strong>{value}</strong><small>{note}</small></div>;
 }
